@@ -1,9 +1,10 @@
 export default {
 	scripts: {
 		// Vite for VanillaJS with Tailwind
-		"tail-watch":
+		"watch:css":
 			"npx tailwindcss -i ./src/input.css -o ./dist/output.css --watch",
-		build: "vite build",
+		"build:css": "npx tailwindcss -i ./src/input.css -o ./dist/output.css",
+		build: "npm run build:css vite build",
 
 		// Nodemon
 		server: "nodemon server.js",
