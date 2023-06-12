@@ -32,8 +32,3 @@
 		--fs-body: 20px;
 	}
 }
-
-/* Utilities Classes */
-.text-primary {
-	color: var(--clr-primary);
-}

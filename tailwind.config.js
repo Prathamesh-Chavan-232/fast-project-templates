@@ -2,16 +2,9 @@
 export default {
 	content: ["./*.html", "./src/**/*.{html,js}"],
 	theme: {
-		screens: {
-			sm: "480px",
-			md: "768px",
-			lg: "976px",
-			xl: "1440pxs",
-		},
 		extend: {
 			colors: {
-    
-                // Add colors 
+				// Add colors
 				// Red / Orangish
 				brightRed: "hsl(12,88%,59%)",
 				brightRedLight: "hsl(12,88%,69%)",
