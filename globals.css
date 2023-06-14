@@ -1,34 +1,44 @@
 /* Colors & font-sizes */
 :root {
-	--clr-primary: #eee;
+  /* Backgroud Colors */
+  --clr-primary: #eee;
+  --clr-bg: #222222;
+  --clr-bg-light: #f4f4f4;
 
-	--clr-bg: #222222;
-	--clr-bg-light: #f4f4f4;
+  /* Title & SubTitles */
+  --clr-title: #363636;
+  --clr-subtitle: #777;
 
-	/* Title & SubTitles */
-	--clr-title: #363636;
-	--clr-subtitle: #777;
+  /* Text Colors */
+  --clr-text: #fff;
+  --clr-text-gray: #aaa;
+  --clr-text-black: #000;
+  --clr-text-blue: #0000ee;
 
-	/* Text Colors */
-	--clr-text-white: #fff;
+  --ff-base: "Source Sans Pro", sans-serif;
+  --ff-accent: "Source Sans Pro", sans-serif;
+  --ff-inter: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
 
-	--clr-text-gray: #aaa;
-	--clr-text-black: #000;
-	--clr-text-blue: #0000ee;
-
-	--ff-primary: "Source Sans Pro", sans-serif;
-	--ff-inter: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
-
-	--ff-body: var(--ff-primary);
-	--ff-heading: var(--ff-primary);
-
-	--fs-primary-heading: 48px;
-	--fs-secondary-heading: 36px;
-	--fs-body: 16px;
+	--fs-300: 16px;
+	--fs-400: 36px;
+	--fs-500: 48px;
 }
-@media (min-width: 50em) {
-	:root {
-		/* Make Font sizes Responsive */
-		--fs-body: 20px;
-	}
+
+@media (prefers-color-scheme: dark) {
+  :root { 
+    /* Backgroud Colors */
+    --clr-primary: #eee;
+    --clr-bg: #222222;
+    --clr-bg-light: #f4f4f4;
+
+    /* Title & SubTitles */
+    --clr-title: #363636;
+    --clr-subtitle: #777;
+
+    /* Text Colors */
+    --clr-text-white: #fff;
+    --clr-text-gray: #aaa;
+    --clr-text-black: #000;
+    --clr-text-blue: #0000ee;
+  }  
 }
