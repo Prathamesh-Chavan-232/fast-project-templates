@@ -1,0 +1,119 @@
+/*
+ * This File includes a minimal CSS reset 
+ * to make things easier to work with
+
+ * It Shall Contain all the global styles
+ * for the project - Colors, Fonts, Font-sizes, etc. 
+ 
+ * It shouldn't contain any styles that unique to a particular component of the project 
+ * or even styles that are only shared between couple of components
+ 
+ * Store Shared styles in a separate "shared" folder & divide unique styles into thier own files
+ 
+*/
+
+/* Minimal CSS Reset */
+
+/* Box sizing rules */
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+/* Make images easier to work with */
+img,
+svg,
+video {
+	max-width: 100%;
+	display: block;
+}
+
+/* Smooth Scrolling */
+html:focus-within {
+	scroll-behavior: smooth;
+}
+
+/* Remove all animations and transitions for people that prefer not to see them */
+@media (prefers-reduced-motion: reduce) {
+	html:focus-within {
+		scroll-behavior: auto;
+	}
+
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
+		scroll-behavior: auto !important;
+	}
+}
+
+/* Global custom properties */
+
+/* Typography */
+:root {
+	/* Font families */
+	--ff-base: "IBM Plex Sans", sans-serif;
+	--ff-accent: "IBM Plex Sans Condensed", sans-serif;
+	/* Font Sizes */
+	--fs-200: clamp(0.88rem, calc(0.96rem + -0.09vw), 0.94rem);
+	--fs-300: clamp(1.13rem, calc(1.08rem + 0.22vw), 1.25rem);
+	--fs-400: clamp(1.35rem, calc(1.2rem + 0.73vw), 1.77rem);
+	--fs-500: clamp(1.62rem, calc(1.31rem + 1.53vw), 2.5rem);
+	--fs-600: clamp(1.94rem, calc(1.39rem + 2.77vw), 3.53rem);
+	--fs-700: clamp(2.33rem, calc(1.41rem + 4.63vw), 5rem);
+	--fs-800: clamp(2.8rem, calc(1.32rem + 7.42vw), 7.07rem);
+}
+
+/* Color Scheme */
+
+/* Light & Dark theme based on system prefrences */
+html {
+	color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: light) {
+	:root {
+		--text: hsl(314, 58%, 7%);
+		--background: hsl(315, 57%, 97%);
+		--primary: hsl(314, 58%, 52%);
+		--secondary: hsl(76, 58%, 72%);
+		--accent: hsl(121, 58%, 62%);
+	}
+}
+
+@media (prefers-color-scheme: dark) {
+	:root {
+		--text: hsl(314, 60%, 93%);
+		--background: hsl(313, 60%, 3%);
+		--primary: hsl(314, 58%, 48%);
+		--secondary: hsl(76, 58%, 28%);
+		--accent: hsl(121, 58%, 38%);
+	}
+}
+
+/* Content styling */
+
+/* Global text style */
+body {
+	font-size: 1.25rem;
+	font-family: system-ui;
+	line-height: 1.6;
+
+	/* Some optimization */
+	-webkit-font-smoothing: antialiased;
+	text-rendering: optimizeSpeed;
+}
+
+/* Content Wrapper */
+
+.content-wrapper {
+	width: min(130ch, 100% - 1rem);
+	margin-inline: auto;
+}
+
+.flow > :where(:not(:first-child)) {
+	margin-top: 1em;
+}
