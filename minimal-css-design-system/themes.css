@@ -40,17 +40,17 @@
 :root {
   --text: #0c170c;
   --background: #f2f8f2;
-  --primary: #2c542e;
+  --accent: #2c542e;
   --secondary: #91a4c5;
-  --accent: #5a539d;
+  --primary: #5a539d;
 }
 @media (prefers-color-scheme: dark) {
   :root {
     --text: #e8f3e8;
     --background: #070d07;
-    --primary: #aad2ac;
+    --accent: #aad2ac;
     --secondary: #3b4e6f;
-    --accent: #6b63ad;
+    --primary: #6b63ad;
   }
 }
 
