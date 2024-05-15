@@ -18,6 +18,25 @@
   }
 }
 
+@media (prefers-color-scheme: light) {
+  :root {
+    --text: #111410;
+    --background: #f4f6f4;
+    --primary: #475341;
+    --secondary: #a9bcbc;
+    --accent: #63737e;
+  }
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #edf0ec;
+    --background: #090b09;
+    --primary: #b1bdab;
+    --secondary: #445757;
+    --accent: #80919c;
+  }
+}
+
 :root {
   --text: #0c170c;
   --background: #f2f8f2;
