@@ -56,20 +56,20 @@ html:focus-within {
 
 @media (prefers-color-scheme: light) {
   :root {
-    --text: #0c0e13;
-    --background: #eceef3;
-    --primary: #333e5c;
-    --secondary: #8b9cc6;
-    --accent: #415790;
+    --clr-text: #0c0e13;
+    --clr-background: #eceef3;
+    --clr-primary: #333e5c;
+    --clr-secondary: #8b9cc6;
+    --clr-accent: #415790;
   }
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --text: #eceef3;
-    --background: #0c0e13;
-    --primary: #a3aecc;
-    --secondary: #394a74;
-    --accent: #6f85be;
+    --clr-text: #eceef3;
+    --clr-background: #0c0e13;
+    --clr-primary: #a3aecc;
+    --clr-secondary: #394a74;
+    --clr-accent: #6f85be;
   }
 }
 
@@ -78,7 +78,7 @@ html {
 }
 
 body {
-  color: var(--clr-body);
+  color: var(--clr-text);
   background-color: var(--clr-background);
   font-family: var(--ff-base);
   font-size: var(--fs-300);
