@@ -56,20 +56,20 @@ html:focus-within {
 
 @media (prefers-color-scheme: light) {
   :root {
-    --clr-text: #0c0e13;
-    --clr-background: #eceef3;
-    --clr-primary: #333e5c;
-    --clr-secondary: #8b9cc6;
-    --clr-accent: #415790;
+    --clr-text: #0e071c;
+    --clr-background: #ede7f9;
+    --clr-primary: #331e71;
+    --clr-secondary: #dd7ea4;
+    --clr-accent: #ad302e;
   }
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --clr-text: #eceef3;
-    --clr-background: #0c0e13;
-    --clr-primary: #a3aecc;
-    --clr-secondary: #394a74;
-    --clr-accent: #6f85be;
+    --clr-text: #eae4f8;
+    --clr-background: #0c0617;
+    --clr-primary: #a38fe1;
+    --clr-secondary: #802247;
+    --clr-accent: #d15351;
   }
 }
 
