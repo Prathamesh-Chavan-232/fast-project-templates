@@ -8,6 +8,10 @@ if (!process.env.DATABASE_URL) {
 
 export const pool = new pg.Pool({ connectionString: process.env.DATABASE_URL });
 
+// Without a listener, losing an idle connection (e.g. a Postgres restart) crashes the process.
+// The pool drops the dead client and reconnects on the next query.
+pool.on("error", (err) => console.error("idle db connection lost:", err.message));
+
 /**
  * Minimal migrations: runs every server/migrations/*.sql once, in filename order,
  * and records it in the _migrations table. Add files like 002_users.sql.
