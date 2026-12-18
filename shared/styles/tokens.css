@@ -41,6 +41,10 @@
   --secondary: hsl(266, 70%, 72%);
   --accent: hsl(274, 70%, 60%);
 
+  /* Brand colour as text (h1, links) */
+  --link: var(--primary);
+  --link-hover: var(--accent-500);
+
   --text-50: hsl(233, 69%, 95%);
   --text-100: hsl(234, 73%, 90%);
   --text-200: hsl(233, 73%, 80%);
@@ -111,6 +115,11 @@
   --primary: hsl(232, 70%, 49%);
   --secondary: hsl(266, 70%, 28%);
   --accent: hsl(274, 70%, 40%);
+
+  /* --primary/--accent are too dark to read as text here */
+  --link: var(--primary-700);
+  --link-hover: var(--accent-700);
+  --muted-foreground: var(--text-700);
 
   --text-50: hsl(233, 69%, 5%);
   --text-100: hsl(234, 73%, 10%);

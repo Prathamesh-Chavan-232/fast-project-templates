@@ -24,13 +24,23 @@ app.use("/api", (_req, res) => {
 const clientDist = join(import.meta.dirname, "..", "..", "client", "dist");
 if (existsSync(clientDist)) {
   app.use(express.static(clientDist, { index: false, maxAge: "1h" }));
+  // Missing build files must 404, not fall back to index.html
+  app.use("/assets", (_req, res) => {
+    res.status(404).type("text").send("Not found");
+  });
   app.get("/{*splat}", (_req, res) => {
     res.sendFile(join(clientDist, "index.html"));
   });
 }
 
 // Express 5 forwards rejected promises from async handlers here
-const onError: ErrorRequestHandler = (err, _req, res, _next) => {
+const onError: ErrorRequestHandler = (err, _req, res, next) => {
+  if (res.headersSent) return next(err);
+  // Client errors from middleware (malformed JSON, body too large, ...) carry a 4xx status
+  if (err.status >= 400 && err.status < 500) {
+    res.status(err.status).json({ error: err.expose ? err.message : "Bad request" });
+    return;
+  }
   console.error(err);
   res.status(500).json({ error: "Internal server error" });
 };
