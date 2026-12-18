@@ -38,7 +38,7 @@
   h1 {
     --flow-space: 2em;
     font-size: var(--fs-700);
-    color: var(--primary);
+    color: var(--link);
   }
 
   h2 {
@@ -60,12 +60,12 @@
   }
 
   a {
-    color: var(--primary);
+    color: var(--link);
   }
 
   a:focus-visible,
   a:hover {
-    color: var(--accent);
+    color: var(--link-hover);
   }
 
   :focus-visible {
