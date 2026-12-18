@@ -1,0 +1,10 @@
+{
+  "name": "React SPA",
+  "description": "Vite + React + TS + Tailwind v4 + router, tokens & dark mode",
+  "order": 1,
+  "deploy": {
+    "vercel": "Push to GitHub → import in Vercel (or `npx vercel`). SPA rewrites are in vercel.json.",
+    "netlify": "Push to GitHub → import in Netlify (or `npx netlify deploy --prod`). Build settings are in netlify.toml.",
+    "none": "Run `pnpm build` and upload dist/ to any static host (SPA: rewrite all routes to /index.html)."
+  }
+}

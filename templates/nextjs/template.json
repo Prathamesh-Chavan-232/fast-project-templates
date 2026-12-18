@@ -1,0 +1,10 @@
+{
+  "name": "Next.js",
+  "description": "Next.js App Router + TS + Tailwind v4, API routes, tokens & dark mode",
+  "order": 3,
+  "deploy": {
+    "vercel": "Push to GitHub → import in Vercel (or `npx vercel`). Zero config.",
+    "netlify": "Push to GitHub → import in Netlify. Netlify detects Next.js automatically; settings in netlify.toml.",
+    "none": "Run `pnpm build && pnpm start` on any Node host."
+  }
+}

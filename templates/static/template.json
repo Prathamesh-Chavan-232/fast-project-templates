@@ -1,0 +1,10 @@
+{
+  "name": "Static site",
+  "description": "Vite + plain HTML/CSS/JS, tokens & dark mode — landing pages, no framework",
+  "order": 2,
+  "deploy": {
+    "vercel": "Push to GitHub → import in Vercel (or `npx vercel`).",
+    "netlify": "Push to GitHub → import in Netlify (or `npx netlify deploy --prod`). Build settings are in netlify.toml.",
+    "none": "Run `pnpm build` and upload dist/ to any static host (GitHub Pages, Cloudflare Pages, S3…)."
+  }
+}

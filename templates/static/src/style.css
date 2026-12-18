@@ -1,0 +1,88 @@
+@import "./styles/tokens.css";
+@import "./styles/reset.css";
+@import "./styles/base.css";
+
+/* styles/* is synced from fast-project-templates/shared. Project styles below (unlayered = wins over base). */
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+.muted {
+  color: var(--muted-foreground);
+}
+
+.site-header {
+  border-bottom: 1px solid var(--border);
+}
+
+.nav {
+  --content-width: 72rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-block: 1rem;
+}
+
+.brand {
+  font-family: var(--ff-accent);
+  font-weight: 700;
+  color: var(--foreground);
+  text-decoration: none;
+}
+
+.hero {
+  flex: 1;
+  padding-block: 4rem;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border: 1px solid transparent;
+  border-radius: var(--radius);
+  font-size: var(--fs-200);
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 150ms, color 150ms;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: var(--primary-foreground);
+}
+
+.btn-primary:hover,
+.btn-primary:focus-visible {
+  background: var(--primary-600);
+  color: var(--primary-foreground);
+}
+
+.btn-outline {
+  background: transparent;
+  border-color: var(--border);
+  color: var(--foreground);
+}
+
+.btn-outline:hover,
+.btn-outline:focus-visible {
+  background: var(--muted);
+  color: var(--foreground);
+}
+
+.site-footer {
+  border-top: 1px solid var(--border);
+  padding-block: 1.5rem;
+  text-align: center;
+  font-size: var(--fs-200);
+}

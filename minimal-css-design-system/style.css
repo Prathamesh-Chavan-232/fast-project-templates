@@ -1,7 +1,0 @@
-@import "globals.css";
-
-.highlight {
-  --default-padding: 1.5rem;
-  padding: var(--default-padding);
-  background: var(--clr-secondary);
-}

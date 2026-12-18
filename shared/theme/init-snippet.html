@@ -1,0 +1,6 @@
+<!--
+  Theme init — paste in <head> BEFORE any stylesheet so the right theme is set before first paint.
+  Keep in sync with: templates/*/index.html, templates/nextjs/src/app/layout.tsx (THEME_INIT).
+  Storage key "theme": "light" | "dark" | absent (= follow system).
+-->
+<script>(function(){try{var t=localStorage.getItem("theme");if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t}catch(e){}})()</script>

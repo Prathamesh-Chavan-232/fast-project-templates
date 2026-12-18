@@ -1,0 +1,15 @@
+{
+  "name": "fastproject-app",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "packageManager": "pnpm@10.24.0",
+  "scripts": {
+    "dev": "pnpm -r --parallel dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "start": "pnpm --filter server start",
+    "db:up": "docker compose up -d db",
+    "db:down": "docker compose down"
+  }
+}

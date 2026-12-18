@@ -1,0 +1,9 @@
+{
+  "name": "Full-stack (React + Express + Postgres)",
+  "description": "pnpm workspace: Vite React client + Express 5 API + Postgres, Docker/Caddy deploy",
+  "order": 4,
+  "deploy": {
+    "docker": "On a VPS with Docker: copy the repo, set DOMAIN + secrets in .env, then `docker compose -f compose.prod.yaml up -d --build`. Caddy gets HTTPS certs automatically.",
+    "none": "Build the Dockerfile and run it anywhere that gives you Postgres (Render, Fly.io, Railway…) with DATABASE_URL set."
+  }
+}

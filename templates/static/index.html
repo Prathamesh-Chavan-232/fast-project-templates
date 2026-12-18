@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Fastproject App" />
+    <title>Fastproject App</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <!-- Theme init: sets data-theme before first paint (see fast-project-templates/shared/theme) -->
+    <script>(function(){try{var t=localStorage.getItem("theme");if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t}catch(e){}})()</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Syne:wght@600..800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/src/style.css" />
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="content-wrapper nav">
+        <a href="/" class="brand">Fastproject App</a>
+        <button type="button" class="btn btn-outline" data-theme-toggle>Theme</button>
+      </nav>
+    </header>
+
+    <main class="content-wrapper flow hero">
+      <h1>Fastproject App</h1>
+      <p class="muted">Plain HTML, CSS and JS on Vite, wired to the shared design tokens. Edit <code>index.html</code> to get started.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#">Get started</a>
+        <a class="btn btn-outline" href="#">Learn more</a>
+      </div>
+    </main>
+
+    <footer class="site-footer muted">© <span data-year></span> Fastproject App</footer>
+  </body>
+</html>
